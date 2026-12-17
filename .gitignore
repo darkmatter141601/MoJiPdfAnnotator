@@ -1,0 +1,12 @@
+# 忽略 Python 编译缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建临时目录（保留 dist 里的最终 exe）
+build/
+*.spec
+
+# 测试文件
+_test_close.pdf
+dist/
+*.exe
